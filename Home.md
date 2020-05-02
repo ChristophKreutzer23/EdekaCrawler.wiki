@@ -47,7 +47,7 @@ The JSON returned look something like this:
 
 ## Sending the data to the messaging profile
 
-The information will be send as JSON data:
+The information will be send as JSON data, the general definition of what will be sent can be found [here](https://github.com/ChristophKreutzer23/WeeklySupermarketOffers/wiki/Scraper).
 
 ```json
 {
