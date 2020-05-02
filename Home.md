@@ -13,4 +13,4 @@ The Edeka website shows offers for the different stores. The following screensho
 
 ## Single Item
 
-![](https://github.com/ChristophKreutzer23/EdekaCrawler/blob/master/documentation/nameAndValidity.png)
+![](https://github.com/ChristophKreutzer23/EdekaCrawler/blob/master/documentation/SingleItem.png)
