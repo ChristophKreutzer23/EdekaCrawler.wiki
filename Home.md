@@ -53,6 +53,7 @@ The information will be send as JSON data, the general definition of what will b
 {
   "name": "Gut & Günstig Gurken",
   "price": 39,
+  "marketId": 96229,
   "valid": {
     "from": 1587808800,
     "to": 1588370400
