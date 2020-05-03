@@ -64,6 +64,7 @@ The information will be send as JSON data, the general definition of what will b
   },
   "description": "aus Spanien oder den Niederlanden, Klasse I, St&uuml;ck",
   "quantity": {
+    "totalAmount": 1,
     "amount": 1,
     "unit": "piece"
   },
